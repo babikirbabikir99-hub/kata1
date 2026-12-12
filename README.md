@@ -36,6 +36,7 @@ de diciembre de 2026 y vuelve a calcularla el día de su cumpleaños.
 ```text
 Nombre: Ana
 Fecha de nacimiento: 2004-12-15
+Fecha de consulta: 2026-12-12
 Edad: 21 años
 Edad el día del cumpleaños: 22 años
 ```
@@ -52,6 +53,9 @@ versión publicada se ejecutaba desde una copia recién clonada de GitHub.
 - **Día 2.** Añadí una segunda consulta para comparar la edad antes del
   cumpleaños y el mismo día del cumpleaños. Verifiqué en consola los
   resultados de 21 y 22 años.
+- **Día 3.** Añadí la opción de pasar la fecha de consulta al ejecutar `Main`
+  en formato `AAAA-MM-DD`. Comprobé que sin argumentos salen 21 años
+  y que con `2026-12-15` salen 22 años.
 
 ## Atajos y flujo de Git
 
