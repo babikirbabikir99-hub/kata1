@@ -20,7 +20,7 @@ public class Person {
         return birthDate;
     }
 
-    public int age0n(LocalDate date) {
+    public int ageOn(LocalDate date) {
         return Period.between(birthDate, date).getYears();
     }
 }
